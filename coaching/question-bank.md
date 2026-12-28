@@ -1,67 +1,72 @@
 # Question bank
 
-Mixed spoken Q&A. Pick across types each session. Mark a question with the date once used.
+Generic topics only: things any well-read person could talk about. Nothing about your job,
+background or resume. Pick across types each session, and mark a question with the date once used.
 
 ## Opinion: take a side
 
-1. Is remote work better for building products than working in an office?
-2. Should every product manager know how to code?
-3. Is it better to be first to market or best in market?
-4. Are AI assistants making people better or lazier at their jobs?
-5. Should companies measure productivity by output or by hours?
-6. Is a good idea or good execution more important?
-7. Should students learn to write essays now that AI can write them?
+1. Is remote work better or worse for people than working in an office?
+2. Should children have smartphones before they turn 13?
+3. Is it better to rent or to buy a home?
+4. Are social media apps doing more good or more harm?
+5. Should cities ban cars from their centres?
+6. Is a four-day work week a good idea?
+7. Should students still learn to write essays now that AI can write them?
 8. Is it better to specialise early or stay a generalist?
+9. Are online reviews still worth trusting?
+10. Should tipping be replaced by higher prices?
 
-## Tell me about a time (behavioural)
+## Explain something (to a curious friend)
 
-9. Tell me about a time you disagreed with your manager.
-10. Tell me about a decision you made with incomplete data.
-11. Tell me about a project that failed. What did you learn?
-12. Tell me about a time you had to say no to a stakeholder.
-13. Tell me about a time you changed your mind.
-14. Tell me about the hardest trade-off you've made in a product.
-15. Tell me about a time you led without authority.
-16. Tell me about feedback that was hard to hear.
+11. Explain how the internet gets a web page to your phone.
+12. Explain why prices go up over time.
+13. Explain how a vaccine trains the body.
+14. Explain what an AI chatbot actually does when it answers.
+15. Explain why some apps are free.
+16. Explain how a credit score works.
+17. Explain why the sky is blue.
+18. Explain what makes a good password.
+19. Explain why flights change price so often.
+20. Explain how GPS knows where you are.
 
-## Explain a concept (to someone smart who isn't in your field)
+## Everyday life
 
-17. Explain what a product manager actually does.
-18. Explain how a large language model works.
-19. Explain what an API is.
-20. Explain why some apps are free.
-21. Explain technical debt.
-22. Explain the difference between an MVP and a prototype.
-23. Explain A/B testing and when not to use it.
-24. Explain what an AI agent is.
+21. What's the best way to learn a new language as an adult?
+22. How would you plan a perfect day off in your city?
+23. What makes a good neighbour?
+24. How do you decide what to cook when you're tired?
+25. What's the best way to make a new friend as an adult?
+26. How should someone start saving money?
+27. What makes a trip memorable?
+28. How do you choose a good book?
 
-## Product and AI builder
+## Technology and the future
 
-25. How would you decide whether to add an AI feature to a product?
-26. How would you measure whether an AI assistant is actually helping users?
-27. Pick an app you use daily. What's one thing you'd change, and why?
-28. How do you prioritise when everything is urgent?
-29. What makes a good product metric?
-30. How would you design a product for first-time smartphone users?
-31. What's a product you think is overrated? Why?
-32. How would you launch a product with no marketing budget?
+29. Will self-driving cars be common in ten years?
+30. What job will AI change most in the next five years?
+31. Should people be allowed to opt out of facial recognition in public?
+32. Is screen time for adults a real problem?
+33. What invention from the last 20 years changed daily life most?
+34. Would you trust a robot to look after an elderly relative?
+35. Should everyone learn some basic coding?
+36. What's one piece of technology you could happily live without?
 
-## About you
+## Hypotheticals
 
-33. Why do you want this role?
-34. What's your biggest strength, with proof?
-35. What's a weakness you're working on?
-36. Where do you see yourself in three years?
-37. What's something you've built that you're proud of?
-38. Why should we pick you over someone with more experience?
+37. If you could change one rule in your country, what would it be?
+38. If you could live in any decade, which would you pick?
+39. If you had to teach a class tomorrow, what subject would you choose?
+40. If you could add one subject to every school, what would it be?
+41. If you could solve one city problem overnight, which one?
+42. If you had a free year with no money worries, how would you spend it?
 
 ## Table Topics (quick and unexpected, Toastmasters style)
 
-39. If you could master one skill overnight, which would it be?
-40. What's the best advice you've ignored?
-41. Describe your ideal weekend in under a minute.
-42. What would you do with an extra hour every day?
-43. What's a small habit that changed your life?
-44. If you could ban one word from meetings, which would it be?
-45. What does success look like to you?
-46. What's something most people get wrong about your job?
+43. If you could master one skill overnight, which would it be?
+44. What's the best advice you've ever ignored?
+45. Describe your ideal weekend in under a minute.
+46. What would you do with an extra hour every day?
+47. What's a small habit that makes a big difference?
+48. If you could ban one word from conversations, which would it be?
+49. What does success look like?
+50. What's a common belief you think is wrong?
