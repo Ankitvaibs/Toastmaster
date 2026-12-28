@@ -40,7 +40,7 @@ or "should not be..."), then say it.
 
 | Week | Rounds | Claims on first try | Held the line | Pattern the coach noticed most |
 |---|---|---|---|---|
-| Dec 28 to Jan 3 | 3 strict (+4 old) | 2 of 3 strict | 1 of 3 strict | First word doesn't match the stance |
+| Dec 28 to Jan 3 | 3 strict (+4 old) | 1 of 3 strict (2 of 4 old) | 1 of 3 strict | First word doesn't match the stance |
 | Jan 4 to Jan 11 | | | | |
 
 ## Decision
