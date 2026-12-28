@@ -1,4 +1,4 @@
-# Coaching: point first, 2-week plan
+# Coaching: claim first, 2-week plan
 
 Live "claim first" drill with Claude in voice mode, about 10 minutes, 3 times a week, Dec 28 to Jan 11.
 
