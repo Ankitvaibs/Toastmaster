@@ -1,25 +1,28 @@
 # Practice log
 
-**One number to watch:** how often take 1 puts the main point in sentence 1 or 2.
+**One number to watch:** claims on first try, out of rounds. A claim is a first sentence someone
+could disagree with; hedges ("it depends", "a balance of both") don't count.
 
-**Goal after 2 weeks (Jan 11):** 8 out of 10 take-1 answers. Session 1 sets the starting point.
+**Second number:** held the line under a counter-argument.
+
+**Goal after 2 weeks (Jan 11):** 8 out of 10 claims on first try. Session 1 sets the starting point.
 
 Paste the coach's end-of-session lines here.
 
-| Date | Question type | Take 1: point in sentence | Take 2: point in sentence | Point first on take 1? |
+| Date | Question | Claim on first try? | Held the line? | First sentence as said |
 |---|---|---|---|---|
 | | | | | |
 
 ## Weekly check
 
-| Week | Rounds | Take 1 point first | Share | Pattern the coach noticed most |
+| Week | Rounds | Claims on first try | Held the line | Pattern the coach noticed most |
 |---|---|---|---|---|
 | Dec 28 to Jan 3 | | | | |
 | Jan 4 to Jan 11 | | | | |
 
-## Decision on Jan 11
+## Decision
 
-- If the share is rising: keep the voice-mode practice and decide whether the delivery tool
-  (ums, pauses, tone) is worth more work.
-- If it is flat: change the drill (for example, write the point in one line before each answer)
-  before building anything.
+- **After the first claim-first session:** if it still adds nothing, stop the AI coach and put the
+  time into a real Toastmasters club's Table Topics, where the pressure is real.
+- **On Jan 11:** if claims on first try are rising, keep going and decide whether the delivery tool
+  (ums, pauses, tone) is worth more work. If flat, change the drill before building anything.
