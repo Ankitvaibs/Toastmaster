@@ -6,10 +6,29 @@ Dated 2026-12-28.
 ## Verdict
 
 **Partly. It diagnoses the problem well, but on its own it will not change how the next real answer
-goes.** It makes the invisible visible (the main point arrived in sentence 5, the restart at 0:07,
+goes, and it fails the most important requirement: coaching on the go, not only grading afterwards.** It makes the invisible visible (the main point arrived in sentence 5, the restart at 0:07,
 the rising ending) which is a real step up from dictation tools that hide all of it. But knowing
 where you stumbled after the fact is not the same as answering better under pressure, and today it
 is too hard to use from a phone to become a habit.
+
+## Requirement: coach on the go, not only evaluate
+
+Added after review, from the user: "It just not has to evaluate also coach me on the go."
+
+**v0.1 does not meet this.** It is a grader: answer, wait, read a report. A coach intervenes while
+you practise: it asks, listens, gives one nudge, makes you try again, and pushes back with a
+follow-up. There are three ways to get there, from cheapest to hardest.
+
+| Level | What it feels like | What it takes | Limits |
+|---|---|---|---|
+| **A. Live coach in Claude voice mode** | Claude asks a question, you answer out loud, it gives **one** nudge ("your point came in your fourth sentence; say it again, starting with it"), you retry, then it probes ("why?", "give me an example"). Works anywhere on the phone. | No code. A coaching script (prompt) saved in a Claude project, plus a question bank. Ready the same day. | Voice mode passes Claude your words as text, not sound, so it can coach structure and content but cannot hear tone, and may tidy away ums. |
+| **B. Voice memo, instant nudge, retake** | Record a take, send it in chat, get three lines back in about a minute (when your point landed, the biggest stumble, the suggested opening), retake, see the gap. | This repo's analyser plus a short chat flow and a "nudge" summary. Needs the speech model reachable from the workspace (huggingface.co allowed) or a hosted speech-to-text service. | Not live during the answer; a short wait between takes. Covers delivery and tone proxies that A cannot. |
+| **C. Live cues while you speak** | A phone web page listens as you answer and shows a few cues in the moment: a timer that turns amber at 20 s if you haven't landed a point, a filler counter, a "pause" cue on a long mid-sentence gap. | An installable phone web page with live audio analysis, plus streaming speech-to-text (a paid streaming service or an on-device model). Several days of work. | Live cues split attention, so they suit drills, not real conversations. "Have you made your point yet" can't be judged reliably live, so cues stay simple (time, fillers, pauses). |
+
+**Recommendation:** start with A now, because it delivers the coaching experience with no build and
+tests whether live nudges change take 1. Add B as the scoreboard that A cannot provide (ums, pauses,
+tone). Build C only if A and B show that in-the-moment cues are what's missing. A daily "question of
+the day" sent to the phone would make practice happen without having to remember it.
 
 ## Is the problem framed right?
 
@@ -68,15 +87,18 @@ suggested opening.
 
 ## Top 3 changes, ranked by impact
 
-1. **Make it work from the phone in under two minutes, with a one-screen report.** Send a voice memo
-   in the Claude chat, get back three numbers and the suggested opening. Validate on 3 to 5 real
-   memos that the transcript keeps the ums and restarts; if it doesn't, switch to a verbatim model
-   such as CrisperWhisper. Nothing else matters if he doesn't use it.
-2. **Build the two-take loop.** Question, take 1, report shows where the point landed and the
-   suggested opening, take 2 immediately, then the gap: "main point at 0:16 in take 1, 0:02 in
-   take 2". The goal is to make take 1 look like take 2 over time.
-3. **Add live pressure.** A question bank plus follow-up probes, with Claude judging the content.
-   Practise in Claude's voice mode as the interviewer while the phone records for the delivery report.
+Revised for the coach-on-the-go requirement.
+
+1. **Live coaching sessions in Claude voice mode (level A).** A coaching script and question bank:
+   one question, one nudge, a retry, a follow-up probe. Works from the phone the same day and
+   attacks the core habit (point first) while practising, not after.
+2. **Voice memo to instant nudge and retake (level B, includes the two-take loop).** Three lines
+   back within about a minute, then a retake and the gap between takes. First check on 3 to 5 real
+   memos that the transcript keeps the ums and restarts; switch to a verbatim model such as
+   CrisperWhisper if not.
+3. **A one-screen report and a visible progress line.** Cut the report to the main-point timing,
+   restarts, long mid-sentence pauses, rising endings and the suggested opening; show take-1 timing
+   week by week. Live cues while speaking (level C) wait until 1 and 2 show they're needed.
 
 ## How to tell it is working
 
