@@ -108,7 +108,7 @@ in the weak answer and sentence 1 in the strong one. The tests use PocketSphinx 
 ## Why build instead of reuse
 
 About 40 open-source projects were checked; none combines delivery measurement with a check
-against an arbitrary question. Details in [`docs/survey.md`](docs/survey.md).
+against an arbitrary question. Details in [`docs/survey.md`](docs/survey.md). A candid product review with the next three changes is in [`docs/pm-review.md`](docs/pm-review.md).
 
 ## Credits
 
